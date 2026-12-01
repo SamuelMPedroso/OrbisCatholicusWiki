@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Imagem indisponível">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5ebd1"/>
+      <stop offset="1" stop-color="#fbf6ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bg)"/>
+  <circle cx="120" cy="112" r="62" fill="none" stroke="#c69214" stroke-width="2" opacity="0.55"/>
+  <circle cx="120" cy="112" r="54" fill="none" stroke="#c69214" stroke-width="1" opacity="0.35"/>
+  <path d="M113 70h14v28h22v14h-22v44h-14v-44H91V98h22z" fill="#5a1824"/>
+  <text x="120" y="208" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#7a5c00" letter-spacing="1.5">ORBIS CATHOLICUS</text>
+</svg>

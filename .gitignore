@@ -1,0 +1,22 @@
+# .NET build output
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+*.swp
+
+# Logs do Serilog
+logs/
+
+# Configurações locais (segredos ficam em dotnet user-secrets, fora do repositório)
+appsettings.*.local.json
+.env
+
+# Claude Code: configurações locais da máquina
+.claude/settings.local.json
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
