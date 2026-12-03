@@ -267,6 +267,7 @@ img {
     color: #23090e;
     padding: 7px 18px;
     font-weight: 600;
+    font-size: 0.82rem;
 }
 
 .header-user .btn-login:hover {
@@ -308,6 +309,7 @@ img {
 
 /* Indicador ativo sutil: só o sublinhado dourado, sem bloco sólido */
 .nav-bar li a.active {
+    background: rgba(255,255,255,0.1);
     color: white;
     border-bottom-color: var(--gold);
     text-decoration: none;
@@ -1329,11 +1331,11 @@ img {
     .portal-banner h2 {
         font-size: 1.6rem;
     }
-
+    
     .portal-content {
         padding: 16px;
     }
-
+    
     .featured-article .featured-body {
         padding: 18px;
     }
