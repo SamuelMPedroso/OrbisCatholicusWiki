@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "A+9jFXMN1kw=",
+  "dgSpecHash": "dCdk+Ix1aqY=",
   "success": true,
   "projectFilePath": "C:\\ProjetosPessoal\\OrbisCatholicusWiki\\src\\OrbisCatholicus.Infrastructure\\OrbisCatholicus.Infrastructure.csproj",
   "expectedPackageFiles": [
@@ -62,5 +62,30 @@
     "C:\\Users\\samuel.pedroso\\.nuget\\packages\\system.composition.typedparts\\9.0.0\\system.composition.typedparts.9.0.0.nupkg.sha512",
     "C:\\Users\\samuel.pedroso\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.0.1\\system.identitymodel.tokens.jwt.8.0.1.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "O pacote 'AutoMapper' 16.1.1 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-6vhm-j9h7-f9gh",
+      "projectPath": "C:\\ProjetosPessoal\\OrbisCatholicusWiki\\src\\OrbisCatholicus.Infrastructure\\OrbisCatholicus.Infrastructure.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\ProjetosPessoal\\OrbisCatholicusWiki\\src\\OrbisCatholicus.Infrastructure\\OrbisCatholicus.Infrastructure.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "O pacote 'AutoMapper' 16.1.1 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-gpwp-5797-mjff",
+      "projectPath": "C:\\ProjetosPessoal\\OrbisCatholicusWiki\\src\\OrbisCatholicus.Infrastructure\\OrbisCatholicus.Infrastructure.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\ProjetosPessoal\\OrbisCatholicusWiki\\src\\OrbisCatholicus.Infrastructure\\OrbisCatholicus.Infrastructure.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }

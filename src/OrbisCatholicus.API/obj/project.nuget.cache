@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "HwtdO2LdoGg=",
+  "dgSpecHash": "O7vbXU+Qh8Y=",
   "success": true,
   "projectFilePath": "C:\\ProjetosPessoal\\OrbisCatholicusWiki\\src\\OrbisCatholicus.API\\OrbisCatholicus.API.csproj",
   "expectedPackageFiles": [
@@ -40,5 +40,42 @@
     "C:\\Users\\samuel.pedroso\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\10.1.5\\swashbuckle.aspnetcore.swaggerui.10.1.5.nupkg.sha512",
     "C:\\Users\\samuel.pedroso\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.0.1\\system.identitymodel.tokens.jwt.8.0.1.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "O pacote 'AutoMapper' 16.1.1 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-6vhm-j9h7-f9gh",
+      "projectPath": "C:\\ProjetosPessoal\\OrbisCatholicusWiki\\src\\OrbisCatholicus.API\\OrbisCatholicus.API.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\ProjetosPessoal\\OrbisCatholicusWiki\\src\\OrbisCatholicus.API\\OrbisCatholicus.API.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "O pacote 'AutoMapper' 16.1.1 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-gpwp-5797-mjff",
+      "projectPath": "C:\\ProjetosPessoal\\OrbisCatholicusWiki\\src\\OrbisCatholicus.API\\OrbisCatholicus.API.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\ProjetosPessoal\\OrbisCatholicusWiki\\src\\OrbisCatholicus.API\\OrbisCatholicus.API.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "O pacote 'Microsoft.OpenApi' 2.4.1 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
+      "projectPath": "C:\\ProjetosPessoal\\OrbisCatholicusWiki\\src\\OrbisCatholicus.API\\OrbisCatholicus.API.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\ProjetosPessoal\\OrbisCatholicusWiki\\src\\OrbisCatholicus.API\\OrbisCatholicus.API.csproj",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }

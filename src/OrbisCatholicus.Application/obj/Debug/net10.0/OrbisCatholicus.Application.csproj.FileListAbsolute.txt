@@ -13,3 +13,4 @@ C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.Application\obj\Debug
 C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.Application\obj\Debug\net10.0\refint\OrbisCatholicus.Application.dll
 C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.Application\obj\Debug\net10.0\OrbisCatholicus.Application.pdb
 C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.Application\obj\Debug\net10.0\ref\OrbisCatholicus.Application.dll
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.Application\obj\Debug\net10.0\OrbisCatholicus.Application.sourcelink.json

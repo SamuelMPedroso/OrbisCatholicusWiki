@@ -701,7 +701,7 @@ img {
 }
 
 .category-card:hover {
-    border-color: var(--gold);
+    border-color: var(--primary);
     box-shadow: var(--shadow-md);
     transform: translateY(-2px);
 }
@@ -1583,6 +1583,37 @@ img {
 
 .scroll-top:hover {
     background: var(--primary-dark);
+}
+
+/* === Estado vazio (seções sem dados no banco) === */
+.empty-state {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-style: italic;
+}
+
+p.empty-state {
+    margin: 6px 0;
+}
+
+.categories-grid > .empty-state {
+    grid-column: 1 / -1;
+}
+
+.sidebar-links li.empty-state {
+    padding: 7px 12px;
+}
+
+/* Imagens vindas do conteúdo dos artigos: nunca maiores que a coluna;
+   se o link quebrar, o emblema de substituição fica pequeno */
+.article-body img {
+    max-width: 100%;
+    height: auto;
+}
+
+.article-body > img.img-fallback,
+.article-body p img.img-fallback {
+    max-width: 160px;
 }
 
 /* === Utility === */

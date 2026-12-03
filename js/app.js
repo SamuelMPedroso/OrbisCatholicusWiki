@@ -6,7 +6,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // === Image Fallback ===
     // Troca imagens que não carregaram (link quebrado, sem internet) por um emblema local.
-    // Verifica também as que já falharam antes deste script rodar.
+    // Escuta na fase de captura para valer também para imagens inseridas depois (conteúdo vindo da API)
+    // e verifica as que já falharam antes deste script rodar.
     const FALLBACK_IMG = 'img/placeholder-sacra.svg';
     function useFallback(img) {
         if (img.dataset.fallbackApplied) return;
@@ -14,11 +15,12 @@ document.addEventListener('DOMContentLoaded', function () {
         img.src = FALLBACK_IMG;
         img.classList.add('img-fallback');
     }
+    document.addEventListener('error', function (e) {
+        if (e.target && e.target.tagName === 'IMG') useFallback(e.target);
+    }, true);
     document.querySelectorAll('img').forEach(function (img) {
         if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) {
             useFallback(img);
-        } else {
-            img.addEventListener('error', function () { useFallback(img); }, { once: true });
         }
     });
 
@@ -54,10 +56,9 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     // === Sidebar Section Collapse ===
-    document.querySelectorAll('.sidebar-section h3').forEach(function (header) {
-        header.addEventListener('click', function () {
-            this.parentElement.classList.toggle('collapsed');
-        });
+    document.addEventListener('click', function (e) {
+        const header = e.target.closest('.sidebar-section h3');
+        if (header) header.parentElement.classList.toggle('collapsed');
     });
 
     // === Scroll to Top Button ===
@@ -78,32 +79,33 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     // === Smooth Scroll for Anchor Links ===
-    document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
-        anchor.addEventListener('click', function (e) {
-            const targetId = this.getAttribute('href');
-            if (targetId === '#') return;
+    document.addEventListener('click', function (e) {
+        const anchor = e.target.closest('a[href^="#"]');
+        if (!anchor) return;
+        const targetId = anchor.getAttribute('href');
+        if (targetId === '#') return;
 
-            const target = document.querySelector(targetId);
-            if (target) {
-                e.preventDefault();
-                const headerOffset = 70;
-                const elementPosition = target.getBoundingClientRect().top;
-                const offsetPosition = elementPosition + window.scrollY - headerOffset;
+        let target = null;
+        try { target = document.querySelector(targetId); } catch (err) { return; }
+        if (!target) return;
 
-                window.scrollTo({
-                    top: offsetPosition,
-                    behavior: 'smooth'
-                });
+        e.preventDefault();
+        const headerOffset = 70;
+        const elementPosition = target.getBoundingClientRect().top;
+        const offsetPosition = elementPosition + window.scrollY - headerOffset;
 
-                // Close mobile sidebar if open
-                if (sidebar && sidebar.classList.contains('open')) {
-                    sidebar.classList.remove('open');
-                    if (sidebarOverlay) {
-                        sidebarOverlay.classList.remove('open');
-                    }
-                }
-            }
+        window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
         });
+
+        // Close mobile sidebar if open
+        if (sidebar && sidebar.classList.contains('open')) {
+            sidebar.classList.remove('open');
+            if (sidebarOverlay) {
+                sidebarOverlay.classList.remove('open');
+            }
+        }
     });
 
     // === Search Input Focus Enhancement ===
@@ -118,40 +120,32 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     // === Category Cards Hover Effect ===
-    document.querySelectorAll('.category-card').forEach(function (card) {
-        card.addEventListener('mouseenter', function () {
-            this.style.borderColor = 'var(--primary)';
-        });
-        card.addEventListener('mouseleave', function () {
-            this.style.borderColor = '';
-        });
-    });
+    // Feito em CSS (.category-card:hover), pois os cartões chegam da API depois do carregamento.
 
     // === Table of Contents Active Highlight ===
-    const tocLinks = document.querySelectorAll('.toc a');
-    const articleSections = document.querySelectorAll('.article-body h2[id], .article-body h3[id]');
+    // Consulta o DOM a cada rolagem porque o índice é montado a partir do conteúdo do artigo.
+    window.addEventListener('scroll', function () {
+        const tocLinks = document.querySelectorAll('.toc a');
+        if (tocLinks.length === 0) return;
+        const articleSections = document.querySelectorAll('.article-body h2[id], .article-body h3[id]');
+        let current = '';
 
-    if (tocLinks.length > 0 && articleSections.length > 0) {
-        window.addEventListener('scroll', function () {
-            let current = '';
-
-            articleSections.forEach(function (section) {
-                const sectionTop = section.offsetTop - 100;
-                if (window.scrollY >= sectionTop) {
-                    current = section.getAttribute('id');
-                }
-            });
-
-            tocLinks.forEach(function (link) {
-                link.style.fontWeight = '';
-                link.style.color = '';
-                if (link.getAttribute('href') === '#' + current) {
-                    link.style.fontWeight = '600';
-                    link.style.color = 'var(--primary)';
-                }
-            });
+        articleSections.forEach(function (section) {
+            const sectionTop = section.offsetTop - 100;
+            if (window.scrollY >= sectionTop) {
+                current = section.getAttribute('id');
+            }
         });
-    }
+
+        tocLinks.forEach(function (link) {
+            link.style.fontWeight = '';
+            link.style.color = '';
+            if (link.getAttribute('href') === '#' + current) {
+                link.style.fontWeight = '600';
+                link.style.color = 'var(--primary)';
+            }
+        });
+    });
 
     // === Reading Progress Bar (Article Pages) ===
     const articleBody = document.querySelector('.article-body');

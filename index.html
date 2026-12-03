@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap">
-    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/style.css?v=4">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
@@ -67,20 +67,7 @@
             </div>
             <div class="sidebar-section">
                 <h3>Categorias <i class="fas fa-chevron-down toggle"></i></h3>
-                <ul class="sidebar-links">
-                    <li><a href="category.html"><i class="fas fa-book-bible"></i> Doutrina</a></li>
-                    <li><a href="category.html"><i class="fas fa-cross"></i> Santos e Beatos</a></li>
-                    <li><a href="category.html"><i class="fas fa-church"></i> Liturgia</a></li>
-                    <li><a href="category.html"><i class="fas fa-landmark"></i> História da Igreja</a></li>
-                    <li><a href="category.html"><i class="fas fa-crown"></i> Papado</a></li>
-                    <li><a href="category.html"><i class="fas fa-hands-praying"></i> Ordens Religiosas</a></li>
-                    <li><a href="category.html"><i class="fas fa-dove"></i> Sacramentos</a></li>
-                    <li><a href="category.html"><i class="fas fa-scale-balanced"></i> Direito Canônico</a></li>
-                    <li><a href="category.html"><i class="fas fa-lightbulb"></i> Filosofia Cristã</a></li>
-                    <li><a href="category.html"><i class="fas fa-palette"></i> Arte Sacra</a></li>
-                    <li><a href="category.html"><i class="fas fa-star"></i> Mariologia</a></li>
-                    <li><a href="category.html"><i class="fas fa-users"></i> Concílios</a></li>
-                </ul>
+                <ul class="sidebar-links" id="sidebarCategories"></ul>
             </div>
             <div class="sidebar-section">
                 <h3>Contribuir <i class="fas fa-chevron-down toggle"></i></h3>
@@ -109,78 +96,44 @@
                 <p class="portal-subtitle">A enciclopédia católica livre que todos podem editar</p>
                 <div class="portal-stats">
                     <div class="stat">
-                        <span class="stat-number">2.847</span>
+                        <span class="stat-number" id="statArticles">–</span>
                         <span class="stat-label">Artigos</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number">12</span>
+                        <span class="stat-number" id="statCategories">–</span>
                         <span class="stat-label">Categorias</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number">534</span>
+                        <span class="stat-number" id="statUsers">–</span>
                         <span class="stat-label">Colaboradores</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number">1.2M</span>
+                        <span class="stat-number" id="statViews">–</span>
                         <span class="stat-label">Visualizações</span>
                     </div>
                 </div>
             </div>
 
             <div class="portal-content">
-                
-                <!-- Santo do Dia (lit-lent = faixa roxa da Quaresma) -->
-                <section class="saint-card lit-lent" aria-labelledby="saint-title">
+
+                <!-- Santo do Dia (a cor da faixa segue o tempo litúrgico, calculado em js/api.js) -->
+                <section class="saint-card lit-ordinary" id="saintCard" aria-labelledby="saint-title">
                     <div class="saint-portrait" aria-hidden="true">
                         <i class="fas fa-cross"></i>
-                </div>
+                    </div>
                     <div class="saint-body">
                         <div class="saint-tags">
-                            <span class="lit-season">Quaresma</span>
-                            <span><i class="fas fa-calendar-day"></i> 16 de março de 2026 · Segunda-feira da 4ª Semana</span>
+                            <span class="lit-season" id="litSeason"></span>
+                            <span><i class="fas fa-calendar-day"></i> <span id="litDate"></span></span>
                         </div>
-                        <div class="saint-kicker">Santo do Dia</div>
-                        <h3 id="saint-title">São Heriberto de Colônia</h3>
-                        <p>Arcebispo de Colônia e chanceler do imperador Oto III, conhecido pela piedade e pela caridade para com os pobres. É lembrado pela dedicação à oração e ao serviço pastoral.</p>
-                        <a href="#" class="read-more">Ler biografia completa →</a>
+                        <div class="saint-kicker" id="saint-title">Santo do Dia</div>
+                        <p class="empty-state">Nenhum santo cadastrado para hoje.</p>
                     </div>
                 </section>
 
                 <!-- Featured Article -->
                 <article class="featured-article">
-                    <div class="featured-body">
-                        <div class="featured-image">
-                            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Council_of_Trent.JPG?width=500" alt="Pintura de uma sessão do Concílio de Trento na igreja de Santa Maria Maggiore" loading="lazy">
-                        </div>
-                        <div class="featured-text">
-                            <span class="seal"><i class="fas fa-star"></i> Artigo em destaque</span>
-                            <h4><a href="article.html">Concílio de Trento</a></h4>
-                            <div class="card-meta">
-                                <span><i class="fas fa-folder"></i> Concílios</span>
-                                <span class="dot">•</span>
-                                <span><i class="far fa-clock"></i> 5 min de leitura</span>
-                                <span class="dot">•</span>
-                                <span>Atualizado em 14 mar 2026</span>
-                            </div>
-                            <p>
-                                O <strong>Concílio de Trento</strong> (1545–1563) foi o décimo nono concílio ecumênico reconhecido 
-                                pela Igreja Católica. Convocado pelo Papa Paulo III, foi uma das respostas mais significativas da 
-                                Igreja à Reforma Protestante. O concílio estabeleceu importantes reformas doutrinárias e disciplinares, 
-                                reafirmando os ensinamentos católicos sobre a Eucaristia, os sacramentos, o papel da Tradição ao 
-                                lado das Escrituras, e o pecado original. As decisões tridentinas moldaram profundamente o 
-                                catolicismo por quatro séculos, até o Concílio Vaticano II...
-                            </p>
-                            <a href="article.html" class="read-more">Continuar lendo →</a>
-                            <div class="read-also">
-                                <div class="read-also-title">Leia também</div>
-                                <ul>
-                                    <li><a href="#">Contrarreforma</a></li>
-                                    <li><a href="#">Rito Tridentino: História e Significado</a></li>
-                                    <li><a href="#">Concílio Vaticano II</a></li>
-                                </ul>
-                        </div>
-                    </div>
-                </div>
+                    <div class="featured-body" id="featuredBody"></div>
                 </article>
 
                 <!-- Main Grid -->
@@ -192,19 +145,8 @@
                             <h3>Sabia que...</h3>
                         </div>
                         <div class="section-box-body">
-                            <ul class="article-list" style="list-style: none; padding: 0;">
-                                <li style="border-bottom: 1px solid #f0f0f0; padding: 6px 0;">
-                                    ✦ ...a <a href="article.html">Basílica de São Pedro</a> levou mais de 120 anos para ser construída?
-                                </li>
-                                <li style="border-bottom: 1px solid #f0f0f0; padding: 6px 0;">
-                                    ✦ ...o <a href="#">Rosário</a> como o conhecemos foi popularizado por São Domingos de Gusmão no século XIII?
-                                </li>
-                                <li style="border-bottom: 1px solid #f0f0f0; padding: 6px 0;">
-                                    ✦ ...Santa Hildegarda de Bingen é considerada a primeira naturalista da Alemanha medieval?
-                                </li>
-                                <li style="padding: 6px 0;">
-                                    ✦ ...o <a href="#">Canto Gregoriano</a> recebe seu nome do Papa Gregório I, embora sua origem seja anterior?
-                                </li>
+                            <ul class="article-list">
+                                <li class="empty-state">Nenhuma curiosidade cadastrada.</li>
                             </ul>
                         </div>
                     </div>
@@ -216,28 +158,7 @@
                             <h3>Artigos Recentes</h3>
                         </div>
                         <div class="section-box-body">
-                            <ul class="article-list">
-                                <li>
-                                    <a href="article.html">Papa Leão XIII e a Encíclica Rerum Novarum</a>
-                                    <div class="article-meta">Autor: Pe. Rafael Mendes · Há 2 horas</div>
-                                </li>
-                                <li>
-                                    <a href="#">Ordem dos Carmelitas Descalços</a>
-                                    <div class="article-meta">Autor: Maria Silva · Há 5 horas</div>
-                                </li>
-                                <li>
-                                    <a href="#">Rito Tridentino: História e Significado</a>
-                                    <div class="article-meta">Autor: João Baptista · Há 8 horas</div>
-                                </li>
-                                <li>
-                                    <a href="#">São Tomás de Aquino e a Suma Teológica</a>
-                                    <div class="article-meta">Autor: Ana Figueira · Ontem</div>
-                                </li>
-                                <li>
-                                    <a href="#">O Dogma da Imaculada Conceição</a>
-                                    <div class="article-meta">Autor: Francisco Xavier · Ontem</div>
-                                </li>
-                            </ul>
+                            <ul class="article-list" id="recentList"></ul>
                         </div>
                     </div>
                 </div>
@@ -251,68 +172,7 @@
                 </div>
 
                 <!-- Categories Grid -->
-                <div class="categories-grid">
-                    <a href="category.html" class="category-card">
-                        <i class="fas fa-book-bible"></i>
-                        <h4>Doutrina</h4>
-                        <p>327 artigos</p>
-                    </a>
-                    <a href="category.html" class="category-card">
-                        <i class="fas fa-cross"></i>
-                        <h4>Santos e Beatos</h4>
-                        <p>584 artigos</p>
-                    </a>
-                    <a href="category.html" class="category-card">
-                        <i class="fas fa-church"></i>
-                        <h4>Liturgia</h4>
-                        <p>213 artigos</p>
-                    </a>
-                    <a href="category.html" class="category-card">
-                        <i class="fas fa-landmark"></i>
-                        <h4>História da Igreja</h4>
-                        <p>456 artigos</p>
-                    </a>
-                    <a href="category.html" class="category-card">
-                        <i class="fas fa-crown"></i>
-                        <h4>Papado</h4>
-                        <p>267 artigos</p>
-                    </a>
-                    <a href="category.html" class="category-card">
-                        <i class="fas fa-hands-praying"></i>
-                        <h4>Ordens Religiosas</h4>
-                        <p>189 artigos</p>
-                    </a>
-                    <a href="category.html" class="category-card">
-                        <i class="fas fa-dove"></i>
-                        <h4>Sacramentos</h4>
-                        <p>98 artigos</p>
-                    </a>
-                    <a href="category.html" class="category-card">
-                        <i class="fas fa-scale-balanced"></i>
-                        <h4>Direito Canônico</h4>
-                        <p>134 artigos</p>
-                    </a>
-                    <a href="category.html" class="category-card">
-                        <i class="fas fa-lightbulb"></i>
-                        <h4>Filosofia Cristã</h4>
-                        <p>178 artigos</p>
-                    </a>
-                    <a href="category.html" class="category-card">
-                        <i class="fas fa-palette"></i>
-                        <h4>Arte Sacra</h4>
-                        <p>156 artigos</p>
-                    </a>
-                    <a href="category.html" class="category-card">
-                        <i class="fas fa-star"></i>
-                        <h4>Mariologia</h4>
-                        <p>142 artigos</p>
-                    </a>
-                    <a href="category.html" class="category-card">
-                        <i class="fas fa-users"></i>
-                        <h4>Concílios</h4>
-                        <p>103 artigos</p>
-                    </a>
-                </div>
+                <div class="categories-grid" id="categoriesGrid"></div>
 
                 <!-- Second Grid -->
                 <div class="section-grid">
@@ -323,28 +183,7 @@
                             <h3>Mais Lidos</h3>
                         </div>
                         <div class="section-box-body">
-                            <ul class="article-list">
-                                <li>
-                                    <a href="article.html">Concílio de Trento</a>
-                                    <div class="article-meta">45.234 visualizações</div>
-                                </li>
-                                <li>
-                                    <a href="#">Santa Teresa de Ávila</a>
-                                    <div class="article-meta">38.102 visualizações</div>
-                                </li>
-                                <li>
-                                    <a href="#">A Eucaristia: Presença Real de Cristo</a>
-                                    <div class="article-meta">32.876 visualizações</div>
-                                </li>
-                                <li>
-                                    <a href="#">São Francisco de Assis</a>
-                                    <div class="article-meta">28.543 visualizações</div>
-                                </li>
-                                <li>
-                                    <a href="#">Os Padres da Igreja</a>
-                                    <div class="article-meta">25.190 visualizações</div>
-                                </li>
-                            </ul>
+                            <ul class="article-list" id="popularList"></ul>
                         </div>
                     </div>
 
@@ -355,21 +194,7 @@
                             <h3>Pensamento do Dia</h3>
                         </div>
                         <div class="section-box-body">
-                            <blockquote style="border-left: 4px solid #c5a028; padding: 12px 16px; background: #fdf5e6; margin: 0;">
-                                <p style="font-style: italic; font-size: 0.95rem; line-height: 1.6;">
-                                    «A medida do amor é amar sem medida.»
-                                </p>
-                                <footer style="font-style: normal; font-size: 0.85rem; color: #72777d; margin-top: 8px;">
-                                    — <strong>Santo Agostinho de Hipona</strong>, Padre e Doutor da Igreja (354–430)
-                                </footer>
-                            </blockquote>
-                            <div style="margin-top: 16px; padding-top: 12px; border-top: 1px solid #e0d8c8;">
-                                <p style="font-size: 0.85rem; color: #54595d;">
-                                    <strong>Sobre o autor:</strong> Santo Agostinho é um dos mais influentes teólogos e filósofos 
-                                    da história cristã. Bispo de Hipona no norte da África, suas obras <em>Confissões</em> 
-                                    e <em>A Cidade de Deus</em> são referências fundamentais da teologia católica.
-                                </p>
-                            </div>
+                            <p class="empty-state">Nenhum pensamento cadastrado para hoje.</p>
                         </div>
                     </div>
                 </div>
@@ -382,20 +207,7 @@
                             <h3>Aguardando Revisão</h3>
                         </div>
                         <div class="section-box-body">
-                            <ul class="article-list">
-                                <li>
-                                    <a href="#">Santa Faustina Kowalska</a>
-                                    <div class="article-meta"><span style="color: #ffc107;">● Pendente</span> · Há 3 horas</div>
-                                </li>
-                                <li>
-                                    <a href="#">A Devoção ao Sagrado Coração</a>
-                                    <div class="article-meta"><span style="color: #ffc107;">● Pendente</span> · Há 6 horas</div>
-                                </li>
-                                <li>
-                                    <a href="#">Ordem dos Pregadores</a>
-                                    <div class="article-meta"><span style="color: #17a2b8;">● Em Revisão</span> · Há 1 dia</div>
-                                </li>
-                            </ul>
+                            <ul class="article-list" id="pendingList"></ul>
                         </div>
                     </div>
 
@@ -406,18 +218,7 @@
                         </div>
                         <div class="section-box-body">
                             <ul class="article-list">
-                                <li>
-                                    <a href="#">Pe. Rafael Mendes</a>
-                                    <div class="article-meta">142 artigos · Revisor</div>
-                                </li>
-                                <li>
-                                    <a href="#">Maria C. Silva</a>
-                                    <div class="article-meta">98 artigos · Autora</div>
-                                </li>
-                                <li>
-                                    <a href="#">João B. Ferreira</a>
-                                    <div class="article-meta">87 artigos · Autor</div>
-                                </li>
+                                <li class="empty-state">Nenhum colaborador ainda.</li>
                             </ul>
                         </div>
                     </div>
@@ -429,18 +230,7 @@
                         </div>
                         <div class="section-box-body">
                             <ul class="article-list">
-                                <li>
-                                    <a href="#">Novo guia de referências bibliográficas</a>
-                                    <div class="article-meta">15 Mar 2026</div>
-                                </li>
-                                <li>
-                                    <a href="#">Mutirão: artigos sobre Quaresma</a>
-                                    <div class="article-meta">10 Mar 2026</div>
-                                </li>
-                                <li>
-                                    <a href="#">Manutenção agendada 20/03</a>
-                                    <div class="article-meta">08 Mar 2026</div>
-                                </li>
+                                <li class="empty-state">Nenhum aviso no momento.</li>
                             </ul>
                         </div>
                     </div>
@@ -503,6 +293,8 @@
         <i class="fas fa-chevron-up"></i>
     </button>
 
-    <script src="js/app.js?v=3"></script>
+    <script src="js/app.js?v=4"></script>
+    <script src="js/api.js?v=4"></script>
+    <script src="js/portal.js?v=4"></script>
 </body>
 </html>

@@ -67,3 +67,17 @@ C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0
 C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\OrbisCatholicus.API.pdb
 C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\OrbisCatholicus.API.genruntimeconfig.cache
 C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\ref\OrbisCatholicus.API.dll
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\bin\Debug\net10.0\OrbisCatholicus.API.staticwebassets.runtime.json
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\bin\Debug\net10.0\OrbisCatholicus.API.runtimeconfig.dev.json
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\OrbisCatholicus.API.sourcelink.json
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\compressed\bff7e98l50-{0}-tchfgznwy8-tchfgznwy8.gz
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\compressed\mduoagcrn5-{0}-2jjmbsfjgb-2jjmbsfjgb.gz
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\compressed\jk90n7sipd-{0}-v1vy2to33n-v1vy2to33n.gz
+C:\ProjetosPessoal\OrbisCatholicusWiki\src\OrbisCatholicus.API\obj\Debug\net10.0\compressed\iwls6xsmo0-{0}-ysew0n4kjn-ysew0n4kjn.gz
